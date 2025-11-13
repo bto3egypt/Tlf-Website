@@ -1,6 +1,6 @@
 "use client";
 
-import { newsData } from "@/lib/news-data";
+import { newsData, NewsItem } from "@/lib/news-data";
 
 export default function News() {
   return (
@@ -12,7 +12,7 @@ export default function News() {
             {newsData.length === 0 ? (
               <h1 className="no-news">لا توجد أخبار حالياً</h1>
             ) : (
-              newsData.map((item) => (
+              newsData.map((item: NewsItem) => (
                 <a key={item.id} href={item.link} className="news-card">
                   <div className="card-header">
                     <span className="category">{item.category}</span>

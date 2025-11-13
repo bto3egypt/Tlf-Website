@@ -1,4 +1,12 @@
-export const newsData = [
+export interface NewsItem {
+  id: number;
+  link: string;
+  category: string;
+  date: string;
+  text: string;
+}
+
+export const newsData: NewsItem[] = [
   {
     id: 1,
     category: "رحله",
